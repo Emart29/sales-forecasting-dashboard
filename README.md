@@ -105,7 +105,7 @@ sales-forecasting-dashboard/
 └── .gitignore
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -135,13 +135,13 @@ streamlit run app.py
 
 1. Open your browser and navigate to `http://localhost:8501`
 
-## 📸 Screenshots
+## Screenshots
 
 ### Forecast Visualization
 
 ![Forecast](screenshots/forecast.png)
 
-## 👤 Author
+## Author
 
 **[Emmanuel Nwanguma]**
 
